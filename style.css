@@ -1,0 +1,18 @@
+:root{--paper:#F4F6F8;--card:#FFFFFF;--navy:#1B2430;--ink:#1B2430;--soft:#5A6675;--rule:#D5DBE1;--red:#1F3A5F;--brass:#1F3A5F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:32px 16px 64px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+header img{width:72px;height:72px;border-radius:16px;box-shadow:0 4px 14px rgba(29,43,58,.25)}
+h1{font-weight:800;color:var(--navy);font-size:clamp(19px,5.6vw,26px);word-break:keep-all;line-height:1.35;margin:0}
+h1 small{display:block;font-family:inherit;font-size:13px;color:var(--brass);letter-spacing:.1em}
+h2{font-weight:800;color:var(--navy);font-size:20px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+h3{font-size:16px;margin:20px 0 4px}
+.lead{font-size:16px}
+section.card,.card{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:4px 18px}
+ol,ul{padding-left:1.4em}
+a{color:var(--navy)}
+.mail{font-weight:700;color:var(--red)}
+footer{margin-top:48px;font-size:12px;color:var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+.shots img{width:100%;border-radius:12px;display:block;border:1px solid var(--rule)}
